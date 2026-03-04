@@ -120,9 +120,9 @@ const Footer = () => {
 
           {/* Column 2 — Contact */}
           <div className={`flex flex-col ${isMobile ? "items-center" : "items-start"}`}>
-            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5" style={{ color: "#FF6B5A" }}>Contacto</h4>
+            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5 lg:mb-6" style={{ color: "#FF6B5A" }}>Contacto</h4>
 
-            <a href="https://wa.me/5547996615473" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 mb-4 group transition-colors duration-200">
+            <a href="https://wa.me/5547996615473" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 mb-5 group transition-colors duration-200">
               <MessageCircleIcon />
               <div>
                 <span className="font-semibold text-sm text-white group-hover:text-[#FF6B5A] transition-colors duration-200 block">WhatsApp</span>
