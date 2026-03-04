@@ -1,6 +1,28 @@
+import { lazy, Suspense } from "react";
 import StickyNav from "@/components/StickyNav";
 import HeroSection from "@/components/HeroSection";
 import BenefitsSection from "@/components/BenefitsSection";
+
+const HowItWorksSection = lazy(() => import("@/components/HowItWorksSection"));
+
+const HowItWorksSkeleton = () => (
+  <div className="py-20 px-5 md:py-28 md:px-10 lg:py-36 lg:px-16 max-w-5xl mx-auto">
+    <div className="flex flex-col items-center gap-3 mb-14">
+      <div className="h-4 w-48 bg-gray-200 rounded animate-pulse" />
+      <div className="h-8 w-72 bg-gray-200 rounded animate-pulse" />
+      <div className="h-4 w-64 bg-gray-200 rounded animate-pulse mt-2" />
+    </div>
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 md:gap-12 lg:gap-10">
+      {[...Array(4)].map((_, i) => (
+        <div key={i} className="flex flex-col items-center gap-4">
+          <div className="w-14 h-14 rounded-full bg-gray-200 animate-pulse" />
+          <div className="h-4 w-32 bg-gray-200 rounded animate-pulse" />
+          <div className="h-16 w-full bg-gray-200 rounded animate-pulse" />
+        </div>
+      ))}
+    </div>
+  </div>
+);
 
 const Index = () => {
   return (
@@ -8,6 +30,9 @@ const Index = () => {
       <StickyNav />
       <HeroSection />
       <BenefitsSection />
+      <Suspense fallback={<HowItWorksSkeleton />}>
+        <HowItWorksSection />
+      </Suspense>
     </>
   );
 };
