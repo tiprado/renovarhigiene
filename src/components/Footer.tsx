@@ -183,7 +183,7 @@ const Footer = () => {
               href="https://wa.me/5547996615473"
               target="_blank"
               rel="noopener noreferrer"
-              className={`inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold shadow-md transition-opacity duration-200 hover:opacity-90 mt-7 ${isMobile ? "w-full max-w-xs mx-auto justify-center" : "w-auto"}`}
+              className={`inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold shadow-md transition-opacity duration-200 hover:opacity-90 mt-7 ${isMobile ? "w-full max-w-xs mx-auto justify-center" : "self-start w-auto"}`}
               style={{ backgroundColor: "#FF6B5A", color: "#FFFFFF" }}
             >
               💬 Agendar agora
