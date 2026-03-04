@@ -122,7 +122,9 @@ const BenefitsSection = () => {
                 className="rounded-lg md:rounded-xl p-2.5 md:p-3 w-fit mb-3 md:mb-4"
                 style={{ backgroundColor: "#FFF3F1" }}
               >
-                <card.Icon size={24} />
+                <span className="md:hidden"><card.Icon size={24} /></span>
+                <span className="hidden md:inline-flex"><card.Icon size={28} /></span>
+              </div>
                 <span className="hidden md:inline-flex"><card.Icon size={28} /></span>
               </div>
               <h3
