@@ -89,7 +89,7 @@ const HeroSection = () => {
         <div
           className="w-[calc(100%-2rem)] md:max-w-md lg:max-w-lg mx-auto lg:mx-0 p-6 md:p-8 rounded-2xl lg:rounded-3xl"
           style={{
-            background: "rgba(255, 255, 255, 0.72)",
+            background: "rgba(255, 255, 255, 0.52)",
             backdropFilter: "blur(8px)",
             WebkitBackdropFilter: "blur(8px)",
             border: "1px solid rgba(255, 255, 255, 0.4)",
