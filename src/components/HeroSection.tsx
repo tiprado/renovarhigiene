@@ -102,11 +102,11 @@ const HeroSection = () => {
           </p>
 
           {/* Benefits */}
-          <ul className="mt-6 space-y-2">
+          <ul className="mt-6 space-y-2 inline-block text-left">
             {benefits.map((b) => (
-              <li key={b} className="flex items-center gap-2 text-base text-headline justify-center lg:justify-start">
+              <li key={b} className="flex items-start gap-2 text-base text-headline">
                 <CheckIcon />
-                {b}
+                <span>{b}</span>
               </li>
             ))}
           </ul>
