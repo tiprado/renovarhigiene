@@ -83,7 +83,7 @@ const HeroSection = () => {
       
 
       {/* Content */}
-      <div className="relative z-20 flex-col min-h-[calc(100svh-3.5rem)] md:min-h-[calc(100vh-4rem)] px-6 py-16 md:px-10 lg:px-16 md:py-20 lg:py-24 text-center md:text-center lg:text-left mx-auto md:max-w-lg lg:max-w-none lg:mx-0 flex items-start justify-end gap-0" style={{ textShadow: "0 1px 3px rgba(0,0,0,0.15)" }}>
+      <div className="relative z-20 flex-col min-h-[calc(100svh-3.5rem)] md:min-h-[calc(100vh-4rem)] px-6 py-16 md:px-10 lg:px-16 md:py-20 lg:py-24 text-center md:text-center lg:text-left mx-auto md:max-w-lg lg:max-w-none lg:mx-0 flex items-start justify-end gap-0" style={{ textShadow: "0 1px 4px rgba(0,0,0,0.25)" }}>
         <div className="lg:max-w-[55%] px-[73px] py-0">
           {/* Trust Badge */}
           <span className="inline-flex items-center gap-2 bg-background/80 text-primary text-sm rounded-full px-4 mb-5 mt-0 pt-[11px] py-[4px] my-[63px]">
