@@ -117,9 +117,25 @@ const BenefitsSection = () => {
     return () => mq.removeEventListener("change", handler);
   }, []);
 
+  const glowStyle: React.CSSProperties = {
+    borderRadius: "50%",
+    background: "radial-gradient(circle, rgba(27,114,184,0.18) 0%, rgba(27,114,184,0.06) 50%, transparent 70%)",
+    pointerEvents: "none",
+    animation: "glowPulse 3s ease-in-out infinite",
+  };
+
   return (
     <section style={{ backgroundColor: "#FAFAF5" }}>
-      <div className="py-16 px-5 md:py-20 md:px-10 lg:py-28 lg:px-16 max-w-6xl mx-auto">
+      <style>{`
+        @keyframes glowPulse {
+          0%, 100% { transform: scale(1); opacity: 0.7; }
+          50% { transform: scale(1.15); opacity: 1; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .glow-orb { animation: none !important; }
+        }
+      `}</style>
+      <div className="py-20 px-5 md:py-24 md:px-10 lg:py-32 lg:px-16 max-w-6xl mx-auto">
 
         {/* ── Header ── */}
         <div ref={header.ref}>
@@ -138,32 +154,92 @@ const BenefitsSection = () => {
           </AnimatedBlock>
         </div>
 
-        {/* ── Grid ── */}
-        <div ref={grid.ref} className="mt-12 md:mt-14 lg:mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-8">
-          {cards.map((card, i) => (
-            <AnimatedBlock
-              key={i}
-              visible={grid.visible}
-              delay={isMobile ? 0 : i * 80}
-              from={{ transform: "translateY(20px)" }}
-              duration={500}
-            >
-              <div
-                className={`bg-white p-5 md:p-6 rounded-xl md:rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-200 h-full${
-                  i === 5 ? " md:col-span-2 md:max-w-[calc(50%-0.75rem)] md:mx-auto lg:col-span-1 lg:max-w-none lg:mx-0" : ""
-                }`}
-                style={{ border: "1px solid #F0F0F0" }}
+        {/* ── Grid with glow orbs ── */}
+        <div className="relative mt-12 md:mt-14 lg:mt-16 mb-8 md:mb-0">
+          {/* Glow orb between row 1 and row 2 */}
+          <div
+            className="glow-orb absolute left-1/2 -translate-x-1/2 z-0"
+            aria-hidden="true"
+            style={{
+              ...glowStyle,
+              width: "100px", height: "100px",
+              filter: "blur(16px)",
+              top: "calc(50% - 50px)",
+            }}
+          />
+          <div
+            className="glow-orb absolute left-1/2 -translate-x-1/2 z-0 hidden md:block"
+            aria-hidden="true"
+            style={{
+              ...glowStyle,
+              width: "120px", height: "120px",
+              filter: "blur(16px)",
+              top: "calc(50% - 60px)",
+            }}
+          />
+          <div
+            className="glow-orb absolute left-1/2 -translate-x-1/2 z-0 hidden lg:block"
+            aria-hidden="true"
+            style={{
+              ...glowStyle,
+              width: "180px", height: "180px",
+              filter: "blur(24px)",
+              top: "calc(50% - 90px)",
+            }}
+          />
+
+          <div ref={grid.ref} className="relative z-[1] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 items-stretch gap-8 md:gap-10 lg:gap-12">
+            {cards.map((card, i) => (
+              <AnimatedBlock
+                key={i}
+                visible={grid.visible}
+                delay={isMobile ? 0 : i * 80}
+                from={{ transform: "translateY(20px)" }}
+                duration={500}
               >
-                <div className="rounded-lg md:rounded-xl p-2.5 md:p-3 w-fit mb-3 md:mb-4" style={{ backgroundColor: "#FFF3F1" }}>
-                  <span className="md:hidden"><card.Icon size={24} /></span>
-                  <span className="hidden md:inline-flex"><card.Icon size={28} /></span>
+                <div
+                  className="bg-white p-5 md:p-6 rounded-xl md:rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-200 h-full flex flex-col"
+                  style={{ border: "1px solid #F0F0F0" }}
+                >
+                  <div className="rounded-lg md:rounded-xl p-2.5 md:p-3 w-fit mb-3 md:mb-4" style={{ backgroundColor: "#FFF3F1" }}>
+                    <span className="md:hidden"><card.Icon size={24} /></span>
+                    <span className="hidden md:inline-flex"><card.Icon size={28} /></span>
+                  </div>
+                  <h3 className="text-base md:text-lg font-bold mb-1.5 md:mb-2" style={{ color: "#0F1D2B" }}>{card.title}</h3>
+                  <p className="text-xs md:text-sm leading-relaxed" style={{ color: "#374151" }}>{card.description}</p>
+                  <p className="text-xs mt-auto pt-3 italic font-medium" style={{ color: "#FF6B5A" }}>{card.sensory}</p>
                 </div>
-                <h3 className="text-base md:text-lg font-bold mb-1.5 md:mb-2" style={{ color: "#0F1D2B" }}>{card.title}</h3>
-                <p className="text-xs md:text-sm leading-relaxed" style={{ color: "#374151" }}>{card.description}</p>
-                <p className="text-xs mt-3 italic font-medium" style={{ color: "#FF6B5A" }}>{card.sensory}</p>
-              </div>
-            </AnimatedBlock>
-          ))}
+              </AnimatedBlock>
+            ))}
+          </div>
+        </div>
+
+        {/* Glow orb between grid and Before/After */}
+        <div className="relative flex justify-center" aria-hidden="true">
+          <div
+            className="glow-orb z-0"
+            style={{
+              ...glowStyle,
+              width: "80px", height: "80px",
+              filter: "blur(12px)",
+            }}
+          />
+          <div
+            className="glow-orb z-0 hidden md:block absolute"
+            style={{
+              ...glowStyle,
+              width: "96px", height: "96px",
+              filter: "blur(14px)",
+            }}
+          />
+          <div
+            className="glow-orb z-0 hidden lg:block absolute"
+            style={{
+              ...glowStyle,
+              width: "144px", height: "144px",
+              filter: "blur(20px)",
+            }}
+          />
         </div>
 
         {/* ── Before / After ── */}
