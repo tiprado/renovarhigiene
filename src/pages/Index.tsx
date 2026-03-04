@@ -7,6 +7,7 @@ const HowItWorksSection = lazy(() => import("@/components/HowItWorksSection"));
 const TestimonialsSection = lazy(() => import("@/components/TestimonialsSection"));
 const WhyRenovarSection = lazy(() => import("@/components/WhyRenovarSection"));
 const FaqSection = lazy(() => import("@/components/FaqSection"));
+const FinalCtaSection = lazy(() => import("@/components/FinalCtaSection"));
 
 const HowItWorksSkeleton = () => (
   <div className="py-20 px-5 md:py-28 md:px-10 lg:py-36 lg:px-16 max-w-5xl mx-auto">
@@ -68,6 +69,12 @@ const FaqSkeleton = () => (
   </div>
 );
 
+const FinalCtaSkeleton = () => (
+  <div className="py-24 md:py-32 lg:py-40 px-6 max-w-3xl mx-auto flex justify-center" style={{ backgroundColor: "#0D3F6E" }}>
+    <div className="h-80 w-full bg-gray-700 rounded-3xl animate-pulse opacity-30" />
+  </div>
+);
+
 const Index = () => {
   return (
     <>
@@ -85,6 +92,9 @@ const Index = () => {
       </Suspense>
       <Suspense fallback={<FaqSkeleton />}>
         <FaqSection />
+      </Suspense>
+      <Suspense fallback={<FinalCtaSkeleton />}>
+        <FinalCtaSection />
       </Suspense>
     </>
   );
