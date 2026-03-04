@@ -138,7 +138,7 @@ const Footer = () => {
               </div>
             </div>
 
-            <div className="flex items-start gap-3 mb-4">
+            <div className="flex items-start gap-3 mb-5">
               <NavigationIcon />
               <div>
                 <span className="font-semibold text-sm text-white block">Região atendida</span>
