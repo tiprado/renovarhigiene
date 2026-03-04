@@ -98,7 +98,7 @@ const Footer = () => {
       <div className="relative z-[1] pt-14 pb-10 px-6 md:pt-16 md:pb-10 md:px-10 lg:pt-20 lg:pb-12 lg:px-16 max-w-6xl mx-auto">
 
         {/* 4-column grid */}
-        <div className={`grid gap-10 md:grid-cols-2 md:gap-10 lg:grid-cols-4 lg:gap-12 ${isMobile ? "text-center" : ""}`}>
+        <div className={`grid gap-10 md:grid-cols-2 md:gap-10 lg:grid-cols-4 lg:gap-12 ${isMobile ? "text-center" : ""}`} style={{ alignItems: "start" }}>
 
           {/* Column 1 — Brand */}
           <div className={`flex flex-col ${isMobile ? "items-center" : "items-start"}`}>
