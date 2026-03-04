@@ -170,7 +170,7 @@ const Footer = () => {
 
           {/* Column 4 — Trust & CTA */}
           <div className={`flex flex-col ${isMobile ? "items-center" : "items-start"}`}>
-            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5" style={{ color: "#FF6B5A" }}>Porquê a Renovar?</h4>
+            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5 lg:mb-6" style={{ color: "#FF6B5A" }}>Porquê a Renovar?</h4>
             <div className="flex flex-col gap-4">
               {trustItems.map((t, i) => (
                 <div key={i} className="flex items-start gap-3">
