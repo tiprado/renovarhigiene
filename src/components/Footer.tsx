@@ -98,7 +98,7 @@ const Footer = () => {
       <div className="relative z-[1] pt-14 pb-10 px-6 md:pt-16 md:pb-10 md:px-10 lg:pt-20 lg:pb-12 lg:px-16 max-w-6xl mx-auto">
 
         {/* 4-column grid */}
-        <div className={`grid gap-10 md:grid-cols-2 md:gap-10 lg:grid-cols-4 lg:gap-12 ${isMobile ? "text-center" : ""}`}>
+        <div className={`grid gap-10 md:grid-cols-2 md:gap-10 lg:grid-cols-4 lg:gap-12 ${isMobile ? "text-center" : ""}`} style={{ alignItems: "start" }}>
 
           {/* Column 1 — Brand */}
           <div className={`flex flex-col ${isMobile ? "items-center" : "items-start"}`}>
@@ -120,9 +120,9 @@ const Footer = () => {
 
           {/* Column 2 — Contact */}
           <div className={`flex flex-col ${isMobile ? "items-center" : "items-start"}`}>
-            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5" style={{ color: "#FF6B5A" }}>Contacto</h4>
+            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5 lg:mb-6" style={{ color: "#FF6B5A" }}>Contacto</h4>
 
-            <a href="https://wa.me/5547996615473" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 mb-4 group transition-colors duration-200">
+            <a href="https://wa.me/5547996615473" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 mb-5 group transition-colors duration-200">
               <MessageCircleIcon />
               <div>
                 <span className="font-semibold text-sm text-white group-hover:text-[#FF6B5A] transition-colors duration-200 block">WhatsApp</span>
@@ -130,7 +130,7 @@ const Footer = () => {
               </div>
             </a>
 
-            <div className="flex items-start gap-3 mb-4">
+            <div className="flex items-start gap-3 mb-5">
               <MapPinIcon />
               <div>
                 <span className="font-semibold text-sm text-white block">Jaraguá do Sul, SC</span>
@@ -138,7 +138,7 @@ const Footer = () => {
               </div>
             </div>
 
-            <div className="flex items-start gap-3 mb-4">
+            <div className="flex items-start gap-3 mb-5">
               <NavigationIcon />
               <div>
                 <span className="font-semibold text-sm text-white block">Região atendida</span>
@@ -157,7 +157,7 @@ const Footer = () => {
 
           {/* Column 3 — Services */}
           <div className={`flex flex-col ${isMobile ? "items-center" : "items-start"}`}>
-            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5" style={{ color: "#FF6B5A" }}>Serviços</h4>
+            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5 lg:mb-6" style={{ color: "#FF6B5A" }}>Serviços</h4>
             <div className="flex flex-col gap-3">
               {services.map((s, i) => (
                 <div key={i} className="flex items-center gap-2">
@@ -170,7 +170,7 @@ const Footer = () => {
 
           {/* Column 4 — Trust & CTA */}
           <div className={`flex flex-col ${isMobile ? "items-center" : "items-start"}`}>
-            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5" style={{ color: "#FF6B5A" }}>Porquê a Renovar?</h4>
+            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5 lg:mb-6" style={{ color: "#FF6B5A" }}>Porquê a Renovar?</h4>
             <div className="flex flex-col gap-4">
               {trustItems.map((t, i) => (
                 <div key={i} className="flex items-start gap-3">
@@ -194,19 +194,28 @@ const Footer = () => {
         {/* Divider */}
         <div className="mt-10 lg:mt-14" style={{ borderTop: "1px solid rgba(255,255,255,0.08)" }} />
 
-        {/* Bottom bar */}
-        <div className="pt-8 pb-2 flex flex-col items-center gap-4 text-center md:flex-row md:items-center md:justify-between md:text-left md:gap-8">
-          <p className="text-xs leading-relaxed" style={{ color: "rgba(255,255,255,0.35)" }}>
-            © 2025 Renovar Higiene · CNPJ XX.XXX.XXX/0001-XX · Jaraguá do Sul, SC, Brasil
-          </p>
-          <div className="hidden lg:flex items-center gap-4">
-            <span className="text-xs" style={{ color: "rgba(255,255,255,0.30)" }}>✓ Profissionais treinados</span>
-            <span className="text-xs" style={{ color: "rgba(255,255,255,0.30)" }}>✓ Produtos certificados</span>
-            <span className="text-xs" style={{ color: "rgba(255,255,255,0.30)" }}>✓ Atendimento garantido</span>
+        {/* Bottom bar — Mobile */}
+        <div className="pt-8 pb-2 flex flex-col items-center text-center md:hidden" style={{ gap: "10px" }}>
+          <p className="text-xs" style={{ color: "rgba(255,255,255,0.35)" }}>© 2025 Renovar Higiene · Jaraguá do Sul, SC</p>
+          <p className="text-xs" style={{ color: "rgba(255,255,255,0.25)" }}>CNPJ XX.XXX.XXX/0001-XX</p>
+          <p className="text-xs italic" style={{ color: "rgba(255,255,255,0.20)" }}>Desenvolvido com ♥ para lares mais saudáveis</p>
+        </div>
+
+        {/* Bottom bar — Tablet */}
+        <div className="hidden md:flex lg:hidden pt-8 pb-2 flex-row items-center justify-between gap-4">
+          <p className="text-xs flex-shrink-0" style={{ color: "rgba(255,255,255,0.35)" }}>© 2025 Renovar Higiene · CNPJ XX.XXX.XXX/0001-XX · Jaraguá do Sul, SC</p>
+          <p className="text-xs italic text-right flex-shrink-0" style={{ color: "rgba(255,255,255,0.25)" }}>Desenvolvido com ♥ para lares mais saudáveis</p>
+        </div>
+
+        {/* Bottom bar — Desktop */}
+        <div className="hidden lg:grid pt-8 pb-2 items-center gap-4" style={{ gridTemplateColumns: "1fr auto 1fr" }}>
+          <p className="text-xs whitespace-nowrap" style={{ color: "rgba(255,255,255,0.35)" }}>© 2025 Renovar Higiene · CNPJ XX.XXX.XXX/0001-XX · Jaraguá do Sul, SC, Brasil</p>
+          <div className="flex items-center justify-center gap-6">
+            <span className="text-xs whitespace-nowrap" style={{ color: "rgba(255,255,255,0.30)" }}>✓ Profissionais treinados</span>
+            <span className="text-xs whitespace-nowrap" style={{ color: "rgba(255,255,255,0.30)" }}>✓ Produtos certificados</span>
+            <span className="text-xs whitespace-nowrap" style={{ color: "rgba(255,255,255,0.30)" }}>✓ Atendimento garantido</span>
           </div>
-          <p className="text-xs italic" style={{ color: "rgba(255,255,255,0.25)" }}>
-            Desenvolvido com ♥ para lares mais saudáveis
-          </p>
+          <p className="text-xs italic whitespace-nowrap text-right" style={{ color: "rgba(255,255,255,0.25)" }}>Desenvolvido com ♥ para lares mais saudáveis</p>
         </div>
       </div>
     </footer>
