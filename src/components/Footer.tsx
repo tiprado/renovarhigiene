@@ -157,7 +157,7 @@ const Footer = () => {
 
           {/* Column 3 — Services */}
           <div className={`flex flex-col ${isMobile ? "items-center" : "items-start"}`}>
-            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5" style={{ color: "#FF6B5A" }}>Serviços</h4>
+            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5 lg:mb-6" style={{ color: "#FF6B5A" }}>Serviços</h4>
             <div className="flex flex-col gap-3">
               {services.map((s, i) => (
                 <div key={i} className="flex items-center gap-2">
