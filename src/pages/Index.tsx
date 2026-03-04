@@ -5,6 +5,7 @@ import BenefitsSection from "@/components/BenefitsSection";
 
 const HowItWorksSection = lazy(() => import("@/components/HowItWorksSection"));
 const TestimonialsSection = lazy(() => import("@/components/TestimonialsSection"));
+const WhyRenovarSection = lazy(() => import("@/components/WhyRenovarSection"));
 
 const HowItWorksSkeleton = () => (
   <div className="py-20 px-5 md:py-28 md:px-10 lg:py-36 lg:px-16 max-w-5xl mx-auto">
@@ -39,6 +40,19 @@ const TestimonialsSkeleton = () => (
   </div>
 );
 
+const WhyRenovarSkeleton = () => (
+  <div className="py-20 px-5 md:py-28 md:px-10 lg:py-36 lg:px-16 max-w-5xl mx-auto" style={{ backgroundColor: "#FAFAF5" }}>
+    <div className="flex flex-col items-center gap-3 mb-14">
+      <div className="h-4 w-48 bg-gray-200 rounded animate-pulse" />
+      <div className="h-8 w-72 bg-gray-200 rounded animate-pulse" />
+    </div>
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
+      <div className="h-96 bg-gray-200 rounded-2xl animate-pulse" />
+      <div className="h-96 bg-gray-200 rounded-2xl animate-pulse" />
+    </div>
+  </div>
+);
+
 const Index = () => {
   return (
     <>
@@ -50,6 +64,9 @@ const Index = () => {
       </Suspense>
       <Suspense fallback={<TestimonialsSkeleton />}>
         <TestimonialsSection />
+      </Suspense>
+      <Suspense fallback={<WhyRenovarSkeleton />}>
+        <WhyRenovarSection />
       </Suspense>
     </>
   );
