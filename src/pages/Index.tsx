@@ -7,6 +7,7 @@ const HowItWorksSection = lazy(() => import("@/components/HowItWorksSection"));
 const TestimonialsSection = lazy(() => import("@/components/TestimonialsSection"));
 const WhyRenovarSection = lazy(() => import("@/components/WhyRenovarSection"));
 const FaqSection = lazy(() => import("@/components/FaqSection"));
+const FooterComponent = lazy(() => import("@/components/Footer"));
 const FinalCtaSection = lazy(() => import("@/components/FinalCtaSection"));
 
 const HowItWorksSkeleton = () => (
