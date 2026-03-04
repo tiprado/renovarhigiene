@@ -184,11 +184,6 @@ const FinalCtaSection = () => {
           </div>
         </AnimatedBlock>
 
-        {/* Footer strip */}
-        <div className="mt-12 lg:mt-16 w-full pt-8 flex flex-col md:flex-row items-center md:justify-between gap-2" style={{ borderTop: "1px solid rgba(255,255,255,0.10)" }}>
-          <p className="text-xs" style={{ color: "rgba(255,255,255,0.40)" }}>© 2025 Renovar Higiene — Jaraguá do Sul, SC</p>
-          <p className="text-xs" style={{ color: "rgba(255,255,255,0.40)" }}>Higienização profissional de sofás, tapetes e estofados</p>
-        </div>
       </div>
     </section>
   );
