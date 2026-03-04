@@ -130,7 +130,7 @@ const Footer = () => {
               </div>
             </a>
 
-            <div className="flex items-start gap-3 mb-4">
+            <div className="flex items-start gap-3 mb-5">
               <MapPinIcon />
               <div>
                 <span className="font-semibold text-sm text-white block">Jaraguá do Sul, SC</span>
