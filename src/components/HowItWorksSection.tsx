@@ -207,29 +207,29 @@ const HowItWorksSection = () => {
         <div ref={cta.ref} className="mt-16 md:mt-20 lg:mt-24">
           <AnimatedBlock visible={cta.visible} delay={150} from={{ transform: "translateY(20px)" }} duration={600}>
             <div
-              className="rounded-2xl md:rounded-3xl p-8 md:p-10 lg:p-12 flex flex-col lg:flex-row items-center lg:items-center lg:justify-between gap-6 lg:gap-12 text-center lg:text-left"
+              className="rounded-2xl md:rounded-3xl p-8 md:p-10 lg:p-12 flex flex-col items-center text-center gap-4 md:gap-6 lg:flex-row lg:items-start lg:justify-between lg:gap-12 lg:text-left"
               style={{ backgroundColor: "#1B72B8" }}
             >
-              <div>
-                <h3 className="text-xl lg:text-2xl font-extrabold leading-snug lg:max-w-sm" style={{ color: "#FFFFFF" }}>
+              <div className="w-full md:max-w-md md:mx-auto lg:mx-0 lg:max-w-sm flex flex-col items-center lg:items-start lg:justify-start">
+                <h3 className="text-xl lg:text-2xl font-extrabold leading-snug text-center lg:text-left w-full lg:max-w-sm" style={{ color: "#FFFFFF" }}>
                   Pronto para ter um sofá limpo e uma casa mais saudável?
                 </h3>
-                <p className="text-sm mt-3 leading-relaxed" style={{ color: "rgba(255,255,255,0.85)" }}>
+                <p className="text-sm mt-2 md:mt-3 leading-relaxed text-center lg:text-left w-full md:max-w-sm lg:max-w-sm" style={{ color: "rgba(255,255,255,0.85)" }}>
                   É só mandar uma mensagem. O Everton responde rápido e sem compromisso.
                 </p>
               </div>
-              <div className="flex flex-col items-center lg:items-start flex-shrink-0 w-full lg:w-auto">
+              <div className="flex flex-col items-center justify-start flex-shrink-0 w-full md:max-w-xs md:mx-auto lg:mx-0 lg:w-auto">
                 <a
                   href="https://wa.me/5547996615473"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Falar com o Everton no WhatsApp agora"
-                  className="block w-full lg:w-auto text-center py-4 lg:px-10 text-base rounded-full font-bold shadow-lg transition-opacity duration-200 hover:opacity-90"
+                  className="block w-full lg:w-auto text-center py-4 lg:px-10 text-base rounded-full font-bold shadow-lg transition-opacity duration-200 hover:opacity-90 mt-2 md:mt-0"
                   style={{ backgroundColor: "#FFFFFF", color: "#1B72B8" }}
                 >
                   💬 Falar com o Everton agora
                 </a>
-                <p className="text-xs mt-2 italic text-center" style={{ color: "rgba(255,255,255,0.70)" }}>
+                <p className="text-xs mt-2 italic text-center w-full" style={{ color: "rgba(255,255,255,0.70)" }}>
                   Sem compromisso. Só uma conversa.
                 </p>
               </div>
