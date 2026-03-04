@@ -72,7 +72,8 @@ const HeroSection = () => {
         fetchPriority="high"
         width={390}
         height={844}
-        className="absolute inset-0 w-full h-full object-cover object-top block md:hidden" />
+        className="absolute inset-0 w-full h-full object-cover block md:hidden"
+        style={{ objectPosition: "50% 20%" }} />
       
 
       {/* Overlay */}
