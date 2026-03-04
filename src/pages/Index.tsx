@@ -97,6 +97,9 @@ const Index = () => {
       <Suspense fallback={<FinalCtaSkeleton />}>
         <FinalCtaSection />
       </Suspense>
+      <Suspense fallback={<div className="py-16 animate-pulse" style={{ backgroundColor: "#0A2240" }}><div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">{[...Array(4)].map((_, i) => <div key={i} className="h-48 bg-gray-700 rounded-xl opacity-20" />)}</div></div>}>
+        <FooterComponent />
+      </Suspense>
     </>
   );
 };
