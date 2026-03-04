@@ -92,17 +92,17 @@ const HeroSection = () => {
           </span>
 
           {/* Headline */}
-          <h1 className="font-bold text-2xl md:text-3xl lg:text-4xl text-headline leading-tight max-w-xl py-0 pb-[50px]">
+          <h1 className="font-bold text-2xl md:text-3xl lg:text-4xl text-headline leading-tight max-w-xl py-0 pb-3">
             Seu sofá pode estar limpo… e a sua família mais protegida
           </h1>
 
           {/* Subheadline */}
-          <p className="text-base lg:text-lg text-body mt-4 max-w-lg pb-[50px]">
+          <p className="text-base lg:text-lg text-body mt-2 max-w-lg pb-3">
             A Renovar Higiene cuida da higienização do seu sofá, tapetes e estofados, para que a sua casa fique mais saudável, cheirosa e aconchegante — sem pesar na sua rotina.
           </p>
 
           {/* Benefits */}
-          <ul className="mt-6 space-y-2 inline-block text-left">
+          <ul className="mt-3 space-y-1 inline-block text-left">
             {benefits.map((b) =>
             <li key={b} className="flex items-start gap-2 text-base text-headline">
                 <CheckIcon />
