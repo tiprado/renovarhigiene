@@ -117,7 +117,7 @@ const HeroSection = () => {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Falar com o Everton no WhatsApp"
-            className="inline-flex items-center justify-center gap-2 bg-cta text-accent-foreground font-semibold rounded-full px-8 py-4 text-lg mt-8 shadow-lg hover:opacity-90 transition-opacity duration-200 w-full md:w-auto pb-0">
+            className="inline-flex items-center justify-center gap-2 bg-cta text-accent-foreground font-semibold rounded-full shadow-lg hover:opacity-90 transition-opacity duration-200 w-full md:w-auto pb-0 px-0 py-0 my-0 mt-0 ml-0 pl-[8px] pr-[97px] text-3xl text-center">
             
             💬 Falar com o Everton no WhatsApp
           </a>
