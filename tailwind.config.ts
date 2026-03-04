@@ -47,6 +47,14 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        navbar: {
+          DEFAULT: "hsl(var(--navbar))",
+          scroll: "hsl(var(--navbar-scroll))",
+        },
+        headline: "hsl(var(--headline))",
+        body: "hsl(var(--body))",
+        cta: "hsl(var(--cta))",
+        microcopy: "hsl(var(--microcopy))",
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
