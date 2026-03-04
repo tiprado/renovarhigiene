@@ -125,8 +125,6 @@ const BenefitsSection = () => {
                 <span className="md:hidden"><card.Icon size={24} /></span>
                 <span className="hidden md:inline-flex"><card.Icon size={28} /></span>
               </div>
-                <span className="hidden md:inline-flex"><card.Icon size={28} /></span>
-              </div>
               <h3
                 className="text-base md:text-lg font-bold mb-1.5 md:mb-2"
                 style={{ color: "#0F1D2B" }}
