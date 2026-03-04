@@ -79,7 +79,7 @@ const HeroSection = () => {
       <div
         className="absolute inset-0 z-10"
         aria-hidden="true"
-        style={{ backgroundColor: "rgba(249, 243, 236, 0.40)" }} />
+        style={{ backgroundColor: "rgba(249, 243, 236, 0.20)" }} />
 
       {/* Content */}
       <div
