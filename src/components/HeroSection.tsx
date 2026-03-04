@@ -83,8 +83,8 @@ const HeroSection = () => {
       
 
       {/* Content */}
-      <div className="relative z-20 flex flex-col justify-center min-h-[calc(100svh-3.5rem)] md:min-h-[calc(100vh-4rem)] px-6 py-16 md:px-10 lg:px-16 md:py-20 lg:py-24 text-center md:text-center lg:text-left mx-auto md:max-w-lg lg:max-w-none lg:mx-0" style={{ textShadow: "0 1px 3px rgba(0,0,0,0.15)" }}>
-        <div className="lg:max-w-[55%]">
+      <div className="relative z-20 flex-col min-h-[calc(100svh-3.5rem)] md:min-h-[calc(100vh-4rem)] px-6 py-16 md:px-10 lg:px-16 md:py-20 lg:py-24 text-center md:text-center lg:text-left mx-auto md:max-w-lg lg:max-w-none lg:mx-0 flex items-start justify-end gap-0" style={{ textShadow: "0 1px 3px rgba(0,0,0,0.15)" }}>
+        <div className="lg:max-w-[55%] px-[73px] py-0">
           {/* Trust Badge */}
           <span className="inline-flex items-center gap-2 bg-background/80 text-primary text-sm rounded-full px-4 mb-5 mt-0 pt-[11px] py-[4px] my-[63px]">
             <ShieldIcon />
@@ -92,12 +92,12 @@ const HeroSection = () => {
           </span>
 
           {/* Headline */}
-          <h1 className="font-bold text-2xl md:text-3xl lg:text-4xl text-headline leading-tight max-w-xl py-0 pb-3">
+          <h1 className="font-bold text-2xl md:text-3xl lg:text-4xl text-headline leading-tight max-w-xl py-0 pb-3 mb-[22px]">
             Seu sofá pode estar limpo… e a sua família mais protegida
           </h1>
 
           {/* Subheadline */}
-          <p className="text-base lg:text-lg text-body mt-2 max-w-lg pb-3">
+          <p className="text-base lg:text-lg text-body max-w-lg pb-3 mt-0 mb-[22px]">
             A Renovar Higiene cuida da higienização do seu sofá, tapetes e estofados, para que a sua casa fique mais saudável, cheirosa e aconchegante — sem pesar na sua rotina.
           </p>
 
@@ -106,7 +106,7 @@ const HeroSection = () => {
             {benefits.map((b) =>
             <li key={b} className="flex items-start gap-2 text-base text-headline">
                 <CheckIcon />
-                <span className="pb-[5px]">{b}</span>
+                <span className="pb-[5px] mb-[22px]">{b}</span>
               </li>
             )}
           </ul>
@@ -117,12 +117,12 @@ const HeroSection = () => {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Falar com o Everton no WhatsApp"
-            className="inline-flex items-center justify-center gap-2 bg-cta text-accent-foreground font-semibold rounded-full shadow-lg hover:opacity-90 transition-opacity duration-200 w-full md:w-auto px-6 md:px-8 py-3 md:py-4 mt-8 text-sm md:text-lg">
-            💬 Falar com o Everton no WhatsApp
+            className="inline-flex items-center justify-center gap-2 text-accent-foreground font-semibold rounded-full shadow-lg transition-opacity duration-200 w-full md:w-auto md:px-8 md:py-4 md:text-lg mt-0 ml-0 mr-0 text-2xl py-[15px] opacity-100 bg-[#185d95] px-[25px] pt-[20px] pb-[20px] pr-0 pl-0">
+            💬 Falar com  Everton  
           </a>
 
           {/* Microcopy */}
-          <p className="text-sm text-microcopy mt-2 italic">
+          <p className="text-sm text-microcopy mt-2 italic my-[24px]">
             Sem compromisso. Pode só tirar dúvidas. Atendimento rápido e atencioso.
           </p>
         </div>
