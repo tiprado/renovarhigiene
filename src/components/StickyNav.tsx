@@ -28,7 +28,7 @@ const StickyNav = () => {
         rel="noopener noreferrer"
         className="bg-background text-primary font-semibold text-xs md:text-sm rounded-full px-4 md:px-5 py-2 shadow-sm hover:opacity-90 transition-opacity duration-200"
       >
-        💬 Falar com Everton
+        💬 Pedir orçamento grátis
       </a>
     </nav>
   );

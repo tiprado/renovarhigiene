@@ -60,7 +60,7 @@ const trustItems = [
   "Resultado visível no mesmo dia do serviço",
   "Equipamento profissional de extracção a vapor",
   "Produtos biodegradáveis, seguros para crianças e pets",
-  "Atendimento personalizado com o Everton",
+  "Atendimento personalizado e orçamento grátis",
   "Satisfação garantida ou voltamos para corrigir",
 ];
 

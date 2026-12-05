@@ -154,7 +154,7 @@ const FinalCtaSection = () => {
               href="https://wa.me/5547996615473"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Quero agendar a higienização agora — falar com Everton no WhatsApp"
+              aria-label="Quero agendar a higienização agora — pedir orçamento grátis no WhatsApp"
               className="block w-full max-w-xs md:w-auto text-center py-5 md:px-12 text-base md:text-lg rounded-full font-bold shadow-xl transition-all duration-200 hover:opacity-90 hover:scale-[1.02] mx-auto"
               style={{ backgroundColor: "#3B8ED0", color: "#FFFFFF" }}
             >

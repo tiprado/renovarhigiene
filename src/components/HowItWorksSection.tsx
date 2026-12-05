@@ -50,7 +50,7 @@ const steps = [
   {
     number: 1,
     title: "Você entra em contacto",
-    description: "Manda uma mensagem para o Everton no WhatsApp. É rápido, sem formulário, sem burocracia.",
+    description: "Manda uma mensagem para a nossa equipa no WhatsApp. É rápido, sem formulário, sem burocracia.",
     reassurance: "Resposta em minutos durante o horário comercial.",
   },
   {
@@ -215,7 +215,7 @@ const HowItWorksSection = () => {
                   Pronto para ter um sofá limpo e uma casa mais saudável?
                 </h3>
                 <p className="text-sm mt-2 md:mt-3 leading-relaxed text-center lg:text-left w-full md:max-w-sm lg:max-w-sm" style={{ color: "rgba(255,255,255,0.85)" }}>
-                  É só mandar uma mensagem. O Everton responde rápido e sem compromisso.
+                  É só mandar uma mensagem. A nossa equipa responde rápido e sem compromisso.
                 </p>
               </div>
               <div className="flex flex-col items-center justify-start flex-shrink-0 w-full md:max-w-xs md:mx-auto lg:mx-0 lg:w-auto">
@@ -223,11 +223,11 @@ const HowItWorksSection = () => {
                   href="https://wa.me/5547996615473"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Falar com o Everton no WhatsApp agora"
+                  aria-label="Pedir orçamento grátis no WhatsApp"
                   className="block w-full lg:w-auto text-center py-4 lg:px-10 text-base rounded-full font-bold shadow-lg transition-opacity duration-200 hover:opacity-90 mt-2 md:mt-0"
                   style={{ backgroundColor: "#FFFFFF", color: "#1B72B8" }}
                 >
-                  💬 Falar com o Everton agora
+                  💬 Pedir orçamento grátis
                 </a>
                 <p className="text-xs mt-2 italic text-center w-full" style={{ color: "rgba(255,255,255,0.70)" }}>
                   Sem compromisso. Só uma conversa.

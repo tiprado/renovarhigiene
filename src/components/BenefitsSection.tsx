@@ -276,11 +276,11 @@ const BenefitsSection = () => {
                 href="https://wa.me/5547996615473"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Quero esse resultado — falar com Everton no WhatsApp"
+                aria-label="Quero esse resultado — pedir orçamento grátis no WhatsApp"
                 className="block w-full lg:w-auto text-center py-4 px-8 text-sm md:text-base rounded-full font-semibold shadow-md transition-opacity duration-200 hover:opacity-90"
                 style={{ backgroundColor: "#1B72B8", color: "#FFFFFF" }}
               >
-                💬 Quero esse resultado — falar com Everton
+                💬 Quero esse resultado — pedir orçamento grátis
               </a>
               <p className="text-xs mt-2 italic text-center" style={{ color: "#6B7280" }}>Atendimento rápido pelo WhatsApp.</p>
             </AnimatedBlock>

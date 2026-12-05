@@ -209,7 +209,7 @@ const WhyRenovarSection = () => {
                   Chega de tentativas que não funcionam
                 </p>
                 <h3 className="text-xl md:text-2xl font-extrabold leading-snug mx-auto max-w-xs md:max-w-lg" style={{ color: "#0F1D2B" }}>
-                  Deixa o Everton cuidar do seu sofá — do jeito certo
+                  Deixa a Renovar Higiene cuidar do seu sofá — do jeito certo
                 </h3>
                 <p className="text-sm mt-3 leading-relaxed mx-auto max-w-xs md:max-w-md" style={{ color: "#374151" }}>
                   Uma conversa no WhatsApp é tudo o que precisa para agendar. Sem formulários, sem burocracia, sem compromisso.
@@ -219,7 +219,7 @@ const WhyRenovarSection = () => {
                 href="https://wa.me/5547996615473"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Quero um sofá limpo de verdade — falar com Everton no WhatsApp"
+                aria-label="Quero um sofá limpo de verdade — pedir orçamento grátis no WhatsApp"
                 className="block w-full max-w-xs md:w-auto text-center py-4 md:px-10 text-base rounded-full font-bold shadow-md transition-opacity duration-200 hover:opacity-90 mt-5 mx-auto"
                 style={{ backgroundColor: "#1B72B8", color: "#FFFFFF" }}
               >

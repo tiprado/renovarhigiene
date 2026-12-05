@@ -70,12 +70,12 @@ const testimonials = [
     avatarBg: "#2E86C8", initials: "CM", name: "Carla M.", detail: "Guaramirim · Higienização de sofá e tapete",
   },
   {
-    quote: "Entrei em contacto de manhã, o Everton respondeu na hora e já agendamos para a semana seguinte. Foi tudo muito fácil, sem aquela coisa de ficar esperando orçamento, sem complicação. Preço justo e resultado excelente.",
+    quote: "Entrei em contacto de manhã, a equipa respondeu na hora e já agendamos para a semana seguinte. Foi tudo muito fácil, sem aquela coisa de ficar esperando orçamento, sem complicação. Preço justo e resultado excelente.",
     highlight: "Sem aquela coisa de ficar esperando orçamento.",
     avatarBg: "#10B981", initials: "PL", name: "Patrícia L.", detail: "Jaraguá do Sul · Higienização e impermeabilização",
   },
   {
-    quote: "Tinha uma mancha horrível no sofá há meses, já tinha tentado de tudo. Achei que ia ter que comprar um sofá novo. O Everton chegou, olhou e disse que tirava. Tirou mesmo. Fiquei boba. Valeu cada centavo.",
+    quote: "Tinha uma mancha horrível no sofá há meses, já tinha tentado de tudo. Achei que ia ter que comprar um sofá novo. O técnico chegou, olhou e disse que tirava. Tirou mesmo. Fiquei boba. Valeu cada centavo.",
     highlight: "Tirou a mancha que eu achei que era para sempre.",
     avatarBg: "#8B5CF6", initials: "RF", name: "Renata F.", detail: "Corupá · Remoção de manchas e higienização",
   },

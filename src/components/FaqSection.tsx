@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     q: "Quanto custa a higienização?",
-    a: "O valor depende do tamanho do sofá, do tipo de tecido e dos serviços escolhidos (higienização simples, remoção de manchas, impermeabilização). O Everton faz uma avaliação rápida pelo WhatsApp e passa o orçamento sem compromisso. Sem surpresas no dia do serviço.",
+    a: "O valor depende do tamanho do sofá, do tipo de tecido e dos serviços escolhidos (higienização simples, remoção de manchas, impermeabilização). A nossa equipa faz uma avaliação rápida pelo WhatsApp e passa o orçamento sem compromisso. Sem surpresas no dia do serviço.",
     s: "Orçamento claro antes de qualquer decisão.",
   },
   {
@@ -80,7 +80,7 @@ const faqs = [
   },
   {
     q: "E se eu não ficar satisfeita com o resultado?",
-    a: "O Everton só fecha o serviço quando você está satisfeita com o resultado. Antes de ir embora, avaliamos juntos o trabalho feito. O objectivo é que você olhe para o sofá e diga: 'ficou exactamente como eu queria.'",
+    a: "A nossa equipa só fecha o serviço quando você está satisfeita com o resultado. Antes de ir embora, avaliamos juntos o trabalho feito. O objectivo é que você olhe para o sofá e diga: 'ficou exactamente como eu queria.'",
     s: "A sua satisfação é o critério de conclusão do serviço.",
   },
 ];
@@ -179,18 +179,18 @@ const FaqSection = () => {
                   Pronta para ter um sofá limpo e uma casa mais saudável?
                 </h3>
                 <p className="text-sm mt-3 leading-relaxed mx-auto max-w-xs md:max-w-md" style={{ color: "rgba(255,255,255,0.85)" }}>
-                  É só uma mensagem. O Everton responde rápido, passa o orçamento e agenda no seu horário.
+                  É só uma mensagem. A nossa equipa responde rápido, passa o orçamento e agenda no seu horário.
                 </p>
               </div>
               <a
                 href="https://wa.me/5547996615473"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Falar com o Everton agora no WhatsApp"
+                aria-label="Pedir orçamento grátis no WhatsApp"
                 className="block w-full max-w-xs md:w-auto text-center py-4 md:px-10 text-base rounded-full font-bold shadow-lg transition-opacity duration-200 hover:opacity-90 mt-5 mx-auto"
                 style={{ backgroundColor: "#FFFFFF", color: "#1B72B8" }}
               >
-                💬 Falar com o Everton agora
+                💬 Pedir orçamento grátis
               </a>
               <p className="text-xs italic mx-auto" style={{ color: "rgba(255,255,255,0.65)" }}>
                 Sem compromisso. Só uma conversa rápida.

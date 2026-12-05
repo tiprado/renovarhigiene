@@ -140,9 +140,9 @@ const HeroSection = () => {
             href="https://wa.me/5547996615473"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Falar com o Everton no WhatsApp"
+            aria-label="Pedir orçamento grátis no WhatsApp"
             className="inline-flex items-center justify-center gap-2 text-accent-foreground font-semibold rounded-full shadow-lg transition-opacity duration-200 w-full md:w-auto py-4 px-6 md:px-8 text-base md:text-lg bg-[#1B72B8]">
-            💬 Falar com Everton
+            💬 Pedir orçamento grátis
           </a>
 
           {/* Microcopy */}
