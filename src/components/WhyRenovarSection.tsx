@@ -33,8 +33,8 @@ function AnimatedBlock({ children, visible, delay = 0, from, duration = 500 }: {
 /* ─── Inline SVGs ─── */
 const XCircleIcon = () => (
   <svg width={28} height={28} viewBox="0 0 24 24" fill="none" aria-hidden="true">
-    <circle cx="12" cy="12" r="10" stroke="#EF4444" strokeWidth="2" />
-    <path d="M15 9l-6 6M9 9l6 6" stroke="#EF4444" strokeWidth="2" strokeLinecap="round" />
+    <circle cx="12" cy="12" r="10" stroke="#1B72B8" strokeWidth="2" />
+    <path d="M15 9l-6 6M9 9l6 6" stroke="#1B72B8" strokeWidth="2" strokeLinecap="round" />
   </svg>
 );
 
@@ -47,7 +47,7 @@ const CheckCircleIcon = () => (
 
 const XMarkSmall = () => (
   <svg width={18} height={18} viewBox="0 0 24 24" fill="none" aria-hidden="true" className="flex-shrink-0 mt-0.5">
-    <path d="M18 6L6 18M6 6l12 12" stroke="#EF4444" strokeWidth="2.5" strokeLinecap="round" />
+    <path d="M18 6L6 18M6 6l12 12" stroke="#1B72B8" strokeWidth="2.5" strokeLinecap="round" />
   </svg>
 );
 
@@ -124,10 +124,10 @@ const WhyRenovarSection = () => {
           >
             <div
               className="bg-white rounded-2xl p-6 md:p-7 flex flex-col h-full"
-              style={{ border: "2px solid #FEE2E2" }}
+              style={{ border: "2px solid #D6E7F5" }}
             >
               <div className="mb-3"><XCircleIcon /></div>
-              <p className="text-xs uppercase tracking-widest font-semibold mb-1" style={{ color: "#EF4444" }}>Tentativa caseira</p>
+              <p className="text-xs uppercase tracking-widest font-semibold mb-1" style={{ color: "#1B72B8" }}>Tentativa caseira</p>
               <h3 className="font-bold text-lg mb-5" style={{ color: "#0F1D2B" }}>O que acontece quando você tenta sozinha</h3>
 
               <div className="flex flex-col gap-4">
@@ -139,8 +139,8 @@ const WhyRenovarSection = () => {
                 ))}
               </div>
 
-              <div className="mt-auto pt-5" style={{ borderTop: "1px solid #FEE2E2" }}>
-                <p className="text-sm font-semibold italic" style={{ color: "#EF4444" }}>
+              <div className="mt-auto pt-5" style={{ borderTop: "1px solid #D6E7F5" }}>
+                <p className="text-sm font-semibold italic" style={{ color: "#1B72B8" }}>
                   Resultado: frustração, dinheiro desperdiçado e sofá ainda sujo.
                 </p>
               </div>
