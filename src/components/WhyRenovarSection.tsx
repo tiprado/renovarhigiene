@@ -221,7 +221,7 @@ const WhyRenovarSection = () => {
                 rel="noopener noreferrer"
                 aria-label="Quero um sofá limpo de verdade — falar com Everton no WhatsApp"
                 className="block w-full max-w-xs md:w-auto text-center py-4 md:px-10 text-base rounded-full font-bold shadow-md transition-opacity duration-200 hover:opacity-90 mt-5 mx-auto"
-                style={{ backgroundColor: "#FF6B5A", color: "#FFFFFF" }}
+                style={{ backgroundColor: "#1B72B8", color: "#FFFFFF" }}
               >
                 💬 Quero um sofá limpo de verdade
               </a>

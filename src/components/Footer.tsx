@@ -184,7 +184,7 @@ const Footer = () => {
               target="_blank"
               rel="noopener noreferrer"
               className={`inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold shadow-md transition-opacity duration-200 hover:opacity-90 mt-7 ${isMobile ? "w-full max-w-xs mx-auto justify-center" : "self-center w-auto"}`}
-              style={{ backgroundColor: "#FF6B5A", color: "#FFFFFF" }}
+              style={{ backgroundColor: "#3B8ED0", color: "#FFFFFF" }}
             >
               💬 Agendar agora
             </a>

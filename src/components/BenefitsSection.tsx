@@ -278,7 +278,7 @@ const BenefitsSection = () => {
                 rel="noopener noreferrer"
                 aria-label="Quero esse resultado — falar com Everton no WhatsApp"
                 className="block w-full lg:w-auto text-center py-4 px-8 text-sm md:text-base rounded-full font-semibold shadow-md transition-opacity duration-200 hover:opacity-90"
-                style={{ backgroundColor: "#FF6B5A", color: "#FFFFFF" }}
+                style={{ backgroundColor: "#1B72B8", color: "#FFFFFF" }}
               >
                 💬 Quero esse resultado — falar com Everton
               </a>
