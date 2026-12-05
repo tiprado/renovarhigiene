@@ -32,7 +32,7 @@ function AnimatedBlock({ children, visible, delay = 0, from, duration = 500 }: {
 
 /* ─── Inline SVGs ─── */
 const StarIcon = ({ size = 16 }: { size?: number }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true">
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="#1B72B8" aria-hidden="true">
     <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
   </svg>
 );
@@ -45,15 +45,15 @@ const ShieldCheckIcon = () => (
 );
 
 const StarLargeIcon = () => (
-  <svg width={30} height={30} viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true">
+  <svg width={30} height={30} viewBox="0 0 24 24" fill="#1B72B8" aria-hidden="true">
     <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
   </svg>
 );
 
 const MapPinIcon = () => (
   <svg width={30} height={30} viewBox="0 0 24 24" fill="none" aria-hidden="true">
-    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="#FF6B5A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-    <circle cx="12" cy="10" r="3" stroke="#FF6B5A" strokeWidth="2" />
+    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="#1B72B8" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <circle cx="12" cy="10" r="3" stroke="#1B72B8" strokeWidth="2" />
   </svg>
 );
 
@@ -67,7 +67,7 @@ const testimonials = [
   {
     quote: "Minha filha tem rinite e eu vivia preocupada com os ácaros no sofá. Depois da higienização, ela melhorou visivelmente. Não sei explicar direito, mas dá para respirar diferente na sala. Recomendo demais para quem tem criança em casa.",
     highlight: "Dá para respirar diferente na sala.",
-    avatarBg: "#FF6B5A", initials: "CM", name: "Carla M.", detail: "Guaramirim · Higienização de sofá e tapete",
+    avatarBg: "#2E86C8", initials: "CM", name: "Carla M.", detail: "Guaramirim · Higienização de sofá e tapete",
   },
   {
     quote: "Entrei em contacto de manhã, o Everton respondeu na hora e já agendamos para a semana seguinte. Foi tudo muito fácil, sem aquela coisa de ficar esperando orçamento, sem complicação. Preço justo e resultado excelente.",
@@ -82,7 +82,7 @@ const testimonials = [
   {
     quote: "Recebi visita no fim de semana e todo mundo perguntou se eu tinha comprado sofá novo. Deu tanto orgulho! A Renovar Higiene transformou a sala completamente. Parece outro apartamento.",
     highlight: "Todo mundo perguntou se eu tinha comprado sofá novo.",
-    avatarBg: "#F59E0B", initials: "JS", name: "Juliana S.", detail: "Jaraguá do Sul · Higienização completa da sala",
+    avatarBg: "#56A5E6", initials: "JS", name: "Juliana S.", detail: "Jaraguá do Sul · Higienização completa da sala",
   },
   {
     quote: "Fiz impermeabilização depois da higienização e foi a melhor decisão. Tenho dois filhos pequenos e cachorro — e agora não fico mais em pânico quando derramam algo no sofá. Simplesmente limpo com um pano e acabou.",
@@ -115,7 +115,7 @@ const TestimonialsSection = () => {
         <div ref={header.ref}>
           <AnimatedBlock visible={header.visible} from={{ transform: "translateY(24px)" }} duration={600}>
             <div className="text-center">
-              <p className="text-xs md:text-sm mb-3 md:mb-4 font-semibold uppercase tracking-widest" style={{ color: "#FF6B5A" }}>
+              <p className="text-xs md:text-sm mb-3 md:mb-4 font-semibold uppercase tracking-widest" style={{ color: "#1B72B8" }}>
                 Quem já experimentou, aprovou
               </p>
               <h2 className="text-2xl md:text-3xl font-extrabold leading-tight mx-auto max-w-xs md:max-w-lg lg:max-w-2xl mt-2" style={{ color: "#0F1D2B" }}>
@@ -161,7 +161,7 @@ const TestimonialsSection = () => {
                 </div>
 
                 {/* Quote mark */}
-                <span className="block font-extrabold text-5xl leading-none mb-2" style={{ color: "#FF6B5A" }} aria-hidden="true">"</span>
+                <span className="block font-extrabold text-5xl leading-none mb-2" style={{ color: "#1B72B8" }} aria-hidden="true">"</span>
 
                 {/* Quote text */}
                 <p className="text-sm md:text-base leading-relaxed flex-1" style={{ color: "#1F2D3D" }}>{t.quote}</p>

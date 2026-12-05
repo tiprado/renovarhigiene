@@ -39,7 +39,7 @@ const CheckCircleSmall = () => (
 );
 
 const StarSmall = () => (
-  <svg width={16} height={16} viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true" className="flex-shrink-0">
+  <svg width={16} height={16} viewBox="0 0 24 24" fill="#56A5E6" aria-hidden="true" className="flex-shrink-0">
     <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
   </svg>
 );
@@ -53,8 +53,8 @@ const ShieldSmall = () => (
 
 const PinSmall = () => (
   <svg width={16} height={16} viewBox="0 0 24 24" fill="none" aria-hidden="true" className="flex-shrink-0">
-    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="#FF6B5A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-    <circle cx="12" cy="10" r="3" stroke="#FF6B5A" strokeWidth="2" />
+    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="#56A5E6" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <circle cx="12" cy="10" r="3" stroke="#56A5E6" strokeWidth="2" />
   </svg>
 );
 
@@ -103,7 +103,7 @@ const FinalCtaSection = () => {
           width: isMobile ? "200px" : "300px",
           height: isMobile ? "200px" : "300px",
           borderRadius: "50%",
-          background: "radial-gradient(circle, rgba(255,107,90,0.20) 0%, transparent 70%)",
+          background: "radial-gradient(circle, rgba(86,165,230,0.22) 0%, transparent 70%)",
           filter: "blur(50px)",
         }}
       />
@@ -118,7 +118,7 @@ const FinalCtaSection = () => {
 
         {/* Eyebrow + Headline */}
         <AnimatedBlock visible={section.visible} delay={100} from={{ transform: "translateY(28px)" }} duration={700}>
-          <p className="text-xs md:text-sm mb-4 md:mb-5 font-semibold uppercase tracking-widest" style={{ color: "#FF6B5A" }}>
+          <p className="text-xs md:text-sm mb-4 md:mb-5 font-semibold uppercase tracking-widest" style={{ color: "#56A5E6" }}>
             O momento é agora
           </p>
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-center mx-auto max-w-xs md:max-w-lg lg:max-w-2xl" style={{ color: "#FFFFFF", lineHeight: "1.15" }}>

@@ -26,46 +26,46 @@ function useInView(threshold = 0.15) {
 /* ─── Inline SVG Icons ─── */
 const SparkleIcon = ({ size = 24 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
-    <path d="M12 2l2.09 6.26L20 10l-5.91 1.74L12 18l-2.09-6.26L4 10l5.91-1.74L12 2z" stroke="#FF6B5A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-    <path d="M19 15l1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3z" stroke="#FF6B5A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M12 2l2.09 6.26L20 10l-5.91 1.74L12 18l-2.09-6.26L4 10l5.91-1.74L12 2z" stroke="#1B72B8" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M19 15l1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3z" stroke="#1B72B8" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
   </svg>
 );
 
 const LeafIcon = ({ size = 24 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
-    <path d="M12 22c-4-4-8-7.5-8-12C4 5.5 7.5 2 12 2c4.5 0 8 3.5 8 8 0 4.5-4 8-8 12z" stroke="#FF6B5A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-    <path d="M12 22V10" stroke="#FF6B5A" strokeWidth="2" strokeLinecap="round" />
-    <path d="M8 14c2-2 4-3 4-4" stroke="#FF6B5A" strokeWidth="2" strokeLinecap="round" />
-    <path d="M16 12c-2-1-3-2-4-2" stroke="#FF6B5A" strokeWidth="2" strokeLinecap="round" />
+    <path d="M12 22c-4-4-8-7.5-8-12C4 5.5 7.5 2 12 2c4.5 0 8 3.5 8 8 0 4.5-4 8-8 12z" stroke="#1B72B8" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M12 22V10" stroke="#1B72B8" strokeWidth="2" strokeLinecap="round" />
+    <path d="M8 14c2-2 4-3 4-4" stroke="#1B72B8" strokeWidth="2" strokeLinecap="round" />
+    <path d="M16 12c-2-1-3-2-4-2" stroke="#1B72B8" strokeWidth="2" strokeLinecap="round" />
   </svg>
 );
 
 const ShieldHeartIcon = ({ size = 24 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
-    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#FF6B5A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-    <path d="M12 16c-1.5-1.5-3-2.5-3-4a2 2 0 0 1 3-1.7A2 2 0 0 1 15 12c0 1.5-1.5 2.5-3 4z" stroke="#FF6B5A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#1B72B8" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M12 16c-1.5-1.5-3-2.5-3-4a2 2 0 0 1 3-1.7A2 2 0 0 1 15 12c0 1.5-1.5 2.5-3 4z" stroke="#1B72B8" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
   </svg>
 );
 
 const ClockIcon = ({ size = 24 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
-    <circle cx="12" cy="12" r="10" stroke="#FF6B5A" strokeWidth="2" />
-    <path d="M12 6v6l4 2" stroke="#FF6B5A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <circle cx="12" cy="12" r="10" stroke="#1B72B8" strokeWidth="2" />
+    <path d="M12 6v6l4 2" stroke="#1B72B8" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
   </svg>
 );
 
 const HouseIcon = ({ size = 24 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
-    <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10.5z" stroke="#FF6B5A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-    <path d="M9 21V14h6v7" stroke="#FF6B5A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10.5z" stroke="#1B72B8" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M9 21V14h6v7" stroke="#1B72B8" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
   </svg>
 );
 
 const SofaIcon = ({ size = 24 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
-    <path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3" stroke="#FF6B5A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-    <path d="M3 11a1 1 0 0 0-1 1v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a1 1 0 0 0-1-1H3z" stroke="#FF6B5A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-    <path d="M5 16v2M19 16v2" stroke="#FF6B5A" strokeWidth="2" strokeLinecap="round" />
+    <path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3" stroke="#1B72B8" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M3 11a1 1 0 0 0-1 1v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a1 1 0 0 0-1-1H3z" stroke="#1B72B8" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M5 16v2M19 16v2" stroke="#1B72B8" strokeWidth="2" strokeLinecap="round" />
   </svg>
 );
 
@@ -141,7 +141,7 @@ const BenefitsSection = () => {
         <div ref={header.ref}>
           <AnimatedBlock visible={header.visible} from={{ transform: "translateY(24px)" }} duration={600}>
             <div className="text-center">
-              <p className="text-xs md:text-sm mb-2 md:mb-3 font-semibold uppercase tracking-widest" style={{ color: "#FF6B5A" }}>
+              <p className="text-xs md:text-sm mb-2 md:mb-3 font-semibold uppercase tracking-widest" style={{ color: "#1B72B8" }}>
                 Para você e para quem você ama
               </p>
               <h2 className="text-2xl md:text-3xl lg:text-4xl font-extrabold leading-tight mx-auto max-w-xs md:max-w-lg lg:max-w-2xl" style={{ color: "#0F1D2B" }}>
@@ -201,13 +201,13 @@ const BenefitsSection = () => {
                   className="bg-white p-5 md:p-6 rounded-xl md:rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-200 h-full flex flex-col"
                   style={{ border: "1px solid #F0F0F0" }}
                 >
-                  <div className="rounded-lg md:rounded-xl p-2.5 md:p-3 w-fit mb-3 md:mb-4" style={{ backgroundColor: "#FFF3F1" }}>
+                  <div className="rounded-lg md:rounded-xl p-2.5 md:p-3 w-fit mb-3 md:mb-4" style={{ backgroundColor: "#EAF3FB" }}>
                     <span className="md:hidden"><card.Icon size={24} /></span>
                     <span className="hidden md:inline-flex"><card.Icon size={28} /></span>
                   </div>
                   <h3 className="text-base md:text-lg font-bold mb-1.5 md:mb-2" style={{ color: "#0F1D2B" }}>{card.title}</h3>
                   <p className="text-xs md:text-sm leading-relaxed" style={{ color: "#374151" }}>{card.description}</p>
-                  <p className="text-xs mt-auto pt-3 italic font-medium" style={{ color: "#FF6B5A" }}>{card.sensory}</p>
+                  <p className="text-xs mt-auto pt-3 italic font-medium" style={{ color: "#1B72B8" }}>{card.sensory}</p>
                 </div>
               </AnimatedBlock>
             ))}
@@ -254,7 +254,7 @@ const BenefitsSection = () => {
               from={isMobile ? { transform: "translateY(20px)" } : { transform: "translateX(-24px)" }}
               duration={600}
             >
-              <p className="text-xs uppercase font-semibold tracking-widest mb-2" style={{ color: "#FF6B5A" }}>A diferença é visível</p>
+              <p className="text-xs uppercase font-semibold tracking-widest mb-2" style={{ color: "#1B72B8" }}>A diferença é visível</p>
               <p className="text-lg md:text-xl font-bold leading-snug" style={{ color: "#0F1D2B" }}>
                 Antes: sofá com manchas, odores e desgaste. Depois: tecido renovado, limpo e protegido.
               </p>

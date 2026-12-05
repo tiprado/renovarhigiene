@@ -99,7 +99,7 @@ const WhyRenovarSection = () => {
         <div ref={header.ref}>
           <AnimatedBlock visible={header.visible} from={{ transform: "translateY(24px)" }} duration={600}>
             <div className="text-center">
-              <p className="text-xs md:text-sm mb-3 md:mb-4 font-semibold uppercase tracking-widest" style={{ color: "#FF6B5A" }}>
+              <p className="text-xs md:text-sm mb-3 md:mb-4 font-semibold uppercase tracking-widest" style={{ color: "#1B72B8" }}>
                 A diferença que você não estava a ver
               </p>
               <h2 className="text-2xl md:text-3xl font-extrabold leading-tight mx-auto max-w-xs md:max-w-lg lg:max-w-2xl mt-2" style={{ color: "#0F1D2B" }}>
@@ -164,8 +164,8 @@ const WhyRenovarSection = () => {
                 style={{
                   top: "-12px",
                   right: "16px",
-                  backgroundColor: "#FF6B5A",
-                  color: "#FFFFFF",
+                  backgroundColor: "#FFFFFF",
+                  color: "#1B72B8",
                   fontSize: "0.75rem",
                   fontWeight: 700,
                   padding: "4px 12px",
@@ -205,7 +205,7 @@ const WhyRenovarSection = () => {
               style={{ border: "2px solid #E8EDF2" }}
             >
               <div>
-                <p className="text-xs uppercase tracking-widest font-semibold mb-3" style={{ color: "#FF6B5A" }}>
+                <p className="text-xs uppercase tracking-widest font-semibold mb-3" style={{ color: "#1B72B8" }}>
                   Chega de tentativas que não funcionam
                 </p>
                 <h3 className="text-xl md:text-2xl font-extrabold leading-snug mx-auto max-w-xs md:max-w-lg" style={{ color: "#0F1D2B" }}>

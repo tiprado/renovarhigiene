@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 
 /* ─── Inline SVGs ─── */
 const StarIcon14 = () => (
-  <svg width={14} height={14} viewBox="0 0 24 24" fill="#F59E0B" aria-hidden="true" className="flex-shrink-0">
+  <svg width={14} height={14} viewBox="0 0 24 24" fill="#56A5E6" aria-hidden="true" className="flex-shrink-0">
     <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
   </svg>
 );
@@ -78,7 +78,7 @@ const Footer = () => {
   return (
     <footer className="relative overflow-hidden" style={{ backgroundColor: "#0A2240" }}>
       {/* Top gradient border */}
-      <div className="w-full" style={{ height: "1px", background: "linear-gradient(to right, transparent, rgba(255,107,90,0.6), rgba(27,114,184,0.6), transparent)" }} aria-hidden="true" />
+      <div className="w-full" style={{ height: "1px", background: "linear-gradient(to right, transparent, rgba(86,165,230,0.6), rgba(27,114,184,0.6), transparent)" }} aria-hidden="true" />
 
       {/* Decorative orb */}
       <div
@@ -104,7 +104,7 @@ const Footer = () => {
           <div className={`flex flex-col ${isMobile ? "items-center" : "items-start"}`}>
             <div>
               <span className="font-extrabold text-2xl text-white">RENOVAR</span>
-              <span className="block text-sm font-light tracking-widest mt-1" style={{ color: "#FF6B5A" }}>Higiene</span>
+              <span className="block text-sm font-light tracking-widest mt-1" style={{ color: "#56A5E6" }}>Higiene</span>
             </div>
             <p className="text-sm leading-relaxed mt-4" style={{ color: "rgba(255,255,255,0.65)", maxWidth: isMobile ? undefined : "200px" }}>
               Higienização profissional de sofás, tapetes e estofados em Jaraguá do Sul.
@@ -120,12 +120,12 @@ const Footer = () => {
 
           {/* Column 2 — Contact */}
           <div className={`flex flex-col ${isMobile ? "items-center" : "items-start"}`}>
-            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5 lg:mb-6" style={{ color: "#FF6B5A" }}>Contacto</h4>
+            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5 lg:mb-6" style={{ color: "#56A5E6" }}>Contacto</h4>
 
             <a href="https://wa.me/5547996615473" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 mb-5 group transition-colors duration-200">
               <MessageCircleIcon />
               <div>
-                <span className="font-semibold text-sm text-white group-hover:text-[#FF6B5A] transition-colors duration-200 block">WhatsApp</span>
+                <span className="font-semibold text-sm text-white group-hover:text-[#56A5E6] transition-colors duration-200 block">WhatsApp</span>
                 <span className="text-sm block" style={{ color: "rgba(255,255,255,0.70)" }}>(47) 99661-5473</span>
               </div>
             </a>
@@ -157,7 +157,7 @@ const Footer = () => {
 
           {/* Column 3 — Services */}
           <div className={`flex flex-col ${isMobile ? "items-center" : "items-start"}`}>
-            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5 lg:mb-6" style={{ color: "#FF6B5A" }}>Serviços</h4>
+            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5 lg:mb-6" style={{ color: "#56A5E6" }}>Serviços</h4>
             <div className="flex flex-col gap-3">
               {services.map((s, i) => (
                 <div key={i} className="flex items-center gap-2">
@@ -170,7 +170,7 @@ const Footer = () => {
 
           {/* Column 4 — Trust & CTA */}
           <div className={`flex flex-col ${isMobile ? "items-center" : "items-start"}`}>
-            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5 lg:mb-6" style={{ color: "#FF6B5A" }}>Porquê a Renovar?</h4>
+            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5 lg:mb-6" style={{ color: "#56A5E6" }}>Porquê a Renovar?</h4>
             <div className="flex flex-col gap-4">
               {trustItems.map((t, i) => (
                 <div key={i} className="flex items-start gap-3">
