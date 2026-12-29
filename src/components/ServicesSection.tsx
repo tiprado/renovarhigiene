@@ -1,8 +1,8 @@
 import { Armchair, BedDouble, CarFront, Layers } from "lucide-react";
 
-const sofaImage = "/renovar-sofa.webp";
-const tapeteImage = "/renovar-tapete.webp";
-const carroImage = "/renovar-carro.webp";
+const sofaImage = "/Imagem%20do%20ChatGPT%2029%20de%20dez.%20de%202026%2C%2019_30_32.webp";
+const tapeteImage = "/Imagem%20do%20ChatGPT%2029%20de%20dez.%20de%202026%2C%2019_30_37.webp";
+const carroImage = "/Imagem%20do%20ChatGPT%2029%20de%20dez.%20de%202026%2C%2019_30_45.webp";
 
 const services = [
   {
