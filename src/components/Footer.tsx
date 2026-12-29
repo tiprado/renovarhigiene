@@ -58,7 +58,7 @@ const services = [
 
 const trustItems = [
   "Resultado visível no mesmo dia do serviço",
-  "Equipamento profissional de extracção a vapor",
+  "Equipamento profissional de extração a vapor",
   "Produtos biodegradáveis, seguros para crianças e pets",
   "Atendimento personalizado e orçamento grátis",
   "Satisfação garantida ou voltamos para corrigir",
@@ -114,13 +114,13 @@ const Footer = () => {
               style={{ backgroundColor: "rgba(255,255,255,0.07)", border: "1px solid rgba(255,255,255,0.12)" }}
             >
               <StarIcon14 />
-              <span className="text-xs font-medium" style={{ color: "rgba(255,255,255,0.80)" }}>4.9 · 47 clientes satisfeitas</span>
+              <span className="text-xs font-medium" style={{ color: "rgba(255,255,255,0.80)" }}>4,9 · 47 clientes satisfeitas</span>
             </div>
           </div>
 
           {/* Column 2 — Contact */}
           <div className={`flex flex-col ${isMobile ? "items-center" : "items-start"}`}>
-            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5 lg:mb-6" style={{ color: "#56A5E6" }}>Contacto</h4>
+            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5 lg:mb-6" style={{ color: "#56A5E6" }}>Contato</h4>
 
             <a href="https://wa.me/5547996615473" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 mb-5 group transition-colors duration-200">
               <MessageCircleIcon />
@@ -150,7 +150,7 @@ const Footer = () => {
               <ClockIcon />
               <div>
                 <span className="font-semibold text-sm text-white block">Horário de atendimento</span>
-                <span className="text-sm block" style={{ color: "rgba(255,255,255,0.70)" }}>Segunda a Sábado · 8h às 18h</span>
+                <span className="text-sm block" style={{ color: "rgba(255,255,255,0.70)" }}>Segunda a sábado · 8h às 18h</span>
               </div>
             </div>
           </div>
@@ -170,7 +170,7 @@ const Footer = () => {
 
           {/* Column 4 — Trust & CTA */}
           <div className={`flex flex-col ${isMobile ? "items-center" : "items-start"}`}>
-            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5 lg:mb-6" style={{ color: "#56A5E6" }}>Porquê a Renovar?</h4>
+            <h4 className="text-xs uppercase tracking-widest font-semibold mb-5 lg:mb-6" style={{ color: "#56A5E6" }}>Por que escolher a Renovar?</h4>
             <div className="flex flex-col gap-4">
               {trustItems.map((t, i) => (
                 <div key={i} className="flex items-start gap-3">
@@ -212,7 +212,7 @@ const Footer = () => {
           <div className="flex items-center justify-center gap-6">
             <span className="text-xs whitespace-nowrap" style={{ color: "rgba(255,255,255,0.30)" }}>✓ Profissionais treinados</span>
             <span className="text-xs whitespace-nowrap" style={{ color: "rgba(255,255,255,0.30)" }}>✓ Produtos certificados</span>
-            <span className="text-xs whitespace-nowrap" style={{ color: "rgba(255,255,255,0.30)" }}>✓ Atendimento garantido</span>
+            <span className="text-xs whitespace-nowrap" style={{ color: "rgba(255,255,255,0.30)" }}>✓ Atendimento personalizado</span>
           </div>
           <p className="text-xs italic whitespace-nowrap text-right" style={{ color: "rgba(255,255,255,0.25)" }}>Desenvolvido com ♥ para lares mais saudáveis</p>
         </div>
