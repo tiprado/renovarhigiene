@@ -60,18 +60,18 @@ const CheckSmall = () => (
 /* ─── Data ─── */
 const diyPoints = [
   "Produto caseiro limpa a superfície, mas não remove ácaros e fungos das fibras profundas.",
-  "O sofá fica húmido horas ou dias, criando ambiente ideal para mofo e odores.",
+  "O sofá fica úmido horas ou dias, criando ambiente ideal para mofo e odores.",
   "Manchas voltam depois que o tecido seca — ou ficam para sempre.",
   "Cheiro de pet e criança persiste mesmo depois de limpar várias vezes.",
-  "Risco de danificar o tecido com produtos errados ou esfregação agressiva.",
+  "Risco de danificar o tecido com produtos errados ou ao esfregar com força.",
   "Tempo e energia gastos sem garantia de resultado.",
 ];
 
 const proPoints = [
-  "Equipamento profissional de extracção a vapor remove sujeira, ácaros e fungos das fibras profundas.",
+  "Equipamento profissional de extração a vapor remove sujeira, ácaros e fungos das fibras profundas.",
   "Sofá seco em horas, sem risco de mofo — processo controlado do início ao fim.",
   "Manchas removidas com produtos especializados. O tecido volta a parecer novo.",
-  "Eliminação de odores de pet, criança e humidade de forma definitiva, não temporária.",
+  "Eliminação de odores de pet, criança e umidade de forma definitiva, não temporária.",
   "Profissionais treinados que conhecem cada tipo de tecido — zero risco de dano.",
   "Resultado visível no mesmo dia. Você vê, sente e cheira a diferença.",
 ];
@@ -100,7 +100,7 @@ const WhyRenovarSection = () => {
           <AnimatedBlock visible={header.visible} from={{ transform: "translateY(24px)" }} duration={600}>
             <div className="text-center">
               <p className="text-xs md:text-sm mb-3 md:mb-4 font-semibold uppercase tracking-widest" style={{ color: "#1B72B8" }}>
-                A diferença que você não estava a ver
+                A diferença que você ainda não tinha percebido
               </p>
               <h2 className="text-2xl md:text-3xl font-extrabold leading-tight mx-auto max-w-xs md:max-w-lg lg:max-w-2xl mt-2" style={{ color: "#0F1D2B" }}>
                 Por que limpar em casa não resolve — e o que a Renovar Higiene faz diferente
@@ -128,7 +128,7 @@ const WhyRenovarSection = () => {
             >
               <div className="mb-3"><XCircleIcon /></div>
               <p className="text-xs uppercase tracking-widest font-semibold mb-1" style={{ color: "#1B72B8" }}>Tentativa caseira</p>
-              <h3 className="font-bold text-lg mb-5" style={{ color: "#0F1D2B" }}>O que acontece quando você tenta sozinha</h3>
+              <h3 className="font-bold text-lg mb-5" style={{ color: "#0F1D2B" }}>O que pode acontecer na limpeza caseira</h3>
 
               <div className="flex flex-col gap-4">
                 {diyPoints.map((text, i) => (
@@ -172,7 +172,7 @@ const WhyRenovarSection = () => {
                   borderRadius: "9999px",
                 }}
               >
-                ✓ Resultado garantido
+                ✓ Cuidado profissional
               </div>
 
               <div className="mb-3"><CheckCircleIcon /></div>
@@ -209,7 +209,7 @@ const WhyRenovarSection = () => {
                   Chega de tentativas que não funcionam
                 </p>
                 <h3 className="text-xl md:text-2xl font-extrabold leading-snug mx-auto max-w-xs md:max-w-lg" style={{ color: "#0F1D2B" }}>
-                  Deixa a Renovar Higiene cuidar do seu sofá — do jeito certo
+                  Deixe a Renovar Higiene cuidar do seu sofá — do jeito certo
                 </h3>
                 <p className="text-sm mt-3 leading-relaxed mx-auto max-w-xs md:max-w-md" style={{ color: "#374151" }}>
                   Uma conversa no WhatsApp é tudo o que precisa para agendar. Sem formulários, sem burocracia, sem compromisso.
