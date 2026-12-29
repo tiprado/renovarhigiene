@@ -49,20 +49,20 @@ function AnimatedBlock({
 const steps = [
   {
     number: 1,
-    title: "Você entra em contacto",
-    description: "Manda uma mensagem para a nossa equipa no WhatsApp. É rápido, sem formulário, sem burocracia.",
+    title: "Você entra em contato",
+    description: "Envie uma mensagem para a nossa equipe pelo WhatsApp. É rápido, sem formulário, sem burocracia.",
     reassurance: "Resposta em minutos durante o horário comercial.",
   },
   {
     number: 2,
     title: "Agendamos no seu horário",
-    description: "Escolhe o dia e horário que melhor encaixa na sua rotina. A Renovar Higiene se adapta a você.",
+    description: "Escolha o dia e o horário que melhor se encaixam na sua rotina. A Renovar Higiene se adapta a você.",
     reassurance: "Sem precisar reorganizar o seu dia.",
   },
   {
     number: 3,
-    title: "A equipa vai até a sua casa",
-    description: "Profissionais treinados chegam com todo o equipamento necessário. Você não precisa preparar nada.",
+    title: "A equipe vai até a sua casa",
+    description: "Nossa equipe chega com todo o equipamento necessário. Você não precisa preparar nada.",
     reassurance: "Tudo resolvido no conforto do seu lar.",
   },
   {
@@ -103,7 +103,7 @@ const HowItWorksSection = () => {
                 Como funciona a higienização da Renovar Higiene?
               </h2>
               <p className="text-sm md:text-base mt-5 leading-relaxed mx-auto max-w-xs md:max-w-md lg:max-w-xl" style={{ color: "#374151" }}>
-                Em poucos passos, o seu sofá fica limpo, o seu lar fica mais saudável — e você não precisa se preocupar com nada.
+                Em poucos passos, seu sofá fica limpo e sua casa fica mais saudável — e você não precisa se preocupar com nada.
               </p>
             </div>
           </AnimatedBlock>
@@ -215,7 +215,7 @@ const HowItWorksSection = () => {
                   Pronto para ter um sofá limpo e uma casa mais saudável?
                 </h3>
                 <p className="text-sm mt-2 md:mt-3 leading-relaxed text-center lg:text-left w-full md:max-w-sm lg:max-w-sm" style={{ color: "rgba(255,255,255,0.85)" }}>
-                  É só mandar uma mensagem. A nossa equipa responde rápido e sem compromisso.
+                  É só mandar uma mensagem. A nossa equipe responde rápido e sem compromisso.
                 </p>
               </div>
               <div className="flex flex-col items-center justify-start flex-shrink-0 w-full md:max-w-xs md:mx-auto lg:mx-0 lg:w-auto">
