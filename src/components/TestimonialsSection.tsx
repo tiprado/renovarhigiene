@@ -70,7 +70,7 @@ const testimonials = [
     avatarBg: "#2E86C8", initials: "CM", name: "Carla M.", detail: "Guaramirim · Higienização de sofá e tapete",
   },
   {
-    quote: "Entrei em contacto de manhã, a equipa respondeu na hora e já agendamos para a semana seguinte. Foi tudo muito fácil, sem aquela coisa de ficar esperando orçamento, sem complicação. Preço justo e resultado excelente.",
+    quote: "Entrei em contato de manhã, a equipe respondeu na hora e já agendamos para a semana seguinte. Foi tudo muito fácil, sem aquela coisa de ficar esperando orçamento, sem complicação. Preço justo e resultado excelente.",
     highlight: "Sem aquela coisa de ficar esperando orçamento.",
     avatarBg: "#10B981", initials: "PL", name: "Patrícia L.", detail: "Jaraguá do Sul · Higienização e impermeabilização",
   },
@@ -135,7 +135,7 @@ const TestimonialsSection = () => {
               <div className="flex gap-0.5">
                 {[...Array(5)].map((_, i) => <StarIcon key={i} size={20} />)}
               </div>
-              <span className="font-bold text-lg" style={{ color: "#0F1D2B" }}>4.9 / 5</span>
+              <span className="font-bold text-lg" style={{ color: "#0F1D2B" }}>4,9 / 5</span>
               <span className="text-sm ml-1" style={{ color: "#6B7280" }}>(47 avaliações)</span>
             </div>
           </AnimatedBlock>
@@ -210,7 +210,7 @@ const TestimonialsSection = () => {
               {/* Item 2 */}
               <div className="flex flex-col items-center text-center gap-1">
                 <StarLargeIcon />
-                <span className="font-extrabold text-2xl mt-2" style={{ color: "#0F1D2B" }}>4.9</span>
+                <span className="font-extrabold text-2xl mt-2" style={{ color: "#0F1D2B" }}>4,9</span>
                 <span className="text-xs uppercase tracking-widest mt-1" style={{ color: "#6B7280" }}>avaliação média</span>
               </div>
 
