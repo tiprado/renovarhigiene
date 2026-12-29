@@ -44,43 +44,43 @@ const ChevronDown = ({ open }: { open: boolean }) => (
 /* ─── FAQ data ─── */
 const faqs = [
   {
-    q: "O sofá vai ficar húmido por muito tempo depois da limpeza?",
-    a: "Não. Utilizamos equipamento profissional de extracção que remove a maior parte da humidade durante o processo. Em condições normais de ventilação, o sofá fica pronto para usar em 2 a 4 horas. Não é como lavar em casa e deixar molhado o dia todo.",
-    s: "Você agenda de manhã e usa o sofá à tarde.",
+    q: "O sofá vai ficar úmido por muito tempo depois da limpeza?",
+    a: "Não. Utilizamos equipamento profissional de extração que remove a maior parte da umidade durante o processo. Em condições normais de ventilação, o sofá fica pronto para usar em 2 a 4 horas. Não é como lavar em casa e deixar molhado o dia todo.",
+    s: "Com boa ventilação, o sofá pode secar no mesmo dia.",
   },
   {
     q: "Já tentei limpar o sofá em casa e a mancha voltou. O que é diferente aqui?",
-    a: "Quando a mancha 'volta', é porque o produto caseiro empurrou a sujeira para as fibras mais profundas sem removê-la completamente. Com a extracção profissional, a sujeira é literalmente aspirada para fora do tecido — não apenas deslocada. O resultado é definitivo.",
+    a: "Quando a mancha 'volta', é porque o produto caseiro empurrou a sujeira para as fibras mais profundas sem removê-la completamente. Com a extração profissional, a sujeira é literalmente aspirada para fora do tecido — não apenas deslocada. O resultado é definitivo.",
     s: "A mancha sai. De verdade.",
   },
   {
     q: "Quanto custa a higienização?",
-    a: "O valor depende do tamanho do sofá, do tipo de tecido e dos serviços escolhidos (higienização simples, remoção de manchas, impermeabilização). A nossa equipa faz uma avaliação rápida pelo WhatsApp e passa o orçamento sem compromisso. Sem surpresas no dia do serviço.",
+    a: "O valor depende do tamanho do sofá, do tipo de tecido e dos serviços escolhidos (higienização simples, remoção de manchas, impermeabilização). A nossa equipe faz uma avaliação rápida pelo WhatsApp e passa o orçamento sem compromisso. Sem surpresas no dia do serviço.",
     s: "Orçamento claro antes de qualquer decisão.",
   },
   {
     q: "O produto vai danificar o tecido do meu sofá?",
-    a: "Não. Antes de iniciar qualquer serviço, avaliamos o tipo de tecido e escolhemos o produto e técnica correctos para aquele material específico. Trabalhamos com sofás de tecido, veludo, linho, microfibra e couro. Cada um tem o tratamento adequado.",
+    a: "Não. Antes de iniciar qualquer serviço, avaliamos o tipo de tecido e escolhemos o produto e técnica corretos para aquele material específico. Trabalhamos com sofás de tecido, veludo, linho, microfibra e couro. Cada um tem o tratamento adequado.",
     s: "O seu sofá está em boas mãos.",
   },
   {
-    q: "Tenho crianças e pet em casa. Os produtos são seguros?",
+    q: "Tenho crianças e animais de estimação em casa. Os produtos são seguros?",
     a: "Sim. Utilizamos produtos biodegradáveis, sem compostos tóxicos, seguros para crianças e animais de estimação. Após a secagem completa (2 a 4 horas), o sofá é totalmente seguro para toda a família.",
     s: "Limpo, seguro e pronto para todos em casa.",
   },
   {
     q: "Preciso tirar as almofadas e preparar alguma coisa antes?",
-    a: "Não precisa de preparar nada. A equipa chega com todo o equipamento necessário e trata de tudo. Se quiser retirar objectos decorativos da área por precaução, é bem-vindo — mas não é obrigatório.",
-    s: "Você não precisa fazer nada. É mesmo assim.",
+    a: "Não precisa preparar nada. A equipe chega com todo o equipamento necessário e trata de tudo. Se quiser retirar objetos decorativos da área por precaução, fique à vontade. Isso é opcional.",
+    s: "Você não precisa preparar nada.",
   },
   {
     q: "Vale a pena fazer impermeabilização depois da higienização?",
-    a: "Muito. A impermeabilização cria uma barreira protectora nas fibras do tecido que repele líquidos e dificulta a fixação de manchas. Para quem tem crianças, pets ou simplesmente quer proteger o investimento, é uma decisão que faz toda a diferença no dia-a-dia.",
-    s: "Derramou alguma coisa? Limpa com um pano e acabou.",
+    a: "Muito. A impermeabilização cria uma barreira protetora nas fibras do tecido que repele líquidos e dificulta a fixação de manchas. Para quem tem crianças, animais de estimação ou simplesmente quer proteger o investimento, é uma decisão que faz toda a diferença no dia a dia.",
+    s: "Derramou alguma coisa? Basta limpar com um pano.",
   },
   {
     q: "E se eu não ficar satisfeita com o resultado?",
-    a: "A nossa equipa só fecha o serviço quando você está satisfeita com o resultado. Antes de ir embora, avaliamos juntos o trabalho feito. O objectivo é que você olhe para o sofá e diga: 'ficou exactamente como eu queria.'",
+    a: "A nossa equipe só finaliza o serviço quando você está satisfeita com o resultado. Antes de ir embora, avaliamos juntos o trabalho feito. O objetivo é que você olhe para o sofá e diga: 'ficou exatamente como eu queria.'",
     s: "A sua satisfação é o critério de conclusão do serviço.",
   },
 ];
@@ -179,7 +179,7 @@ const FaqSection = () => {
                   Pronta para ter um sofá limpo e uma casa mais saudável?
                 </h3>
                 <p className="text-sm mt-3 leading-relaxed mx-auto max-w-xs md:max-w-md" style={{ color: "rgba(255,255,255,0.85)" }}>
-                  É só uma mensagem. A nossa equipa responde rápido, passa o orçamento e agenda no seu horário.
+                  É só uma mensagem. A nossa equipe responde rápido, passa o orçamento e agenda no seu horário.
                 </p>
               </div>
               <a
