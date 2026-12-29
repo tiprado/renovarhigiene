@@ -2,6 +2,7 @@ import { lazy, Suspense } from "react";
 import StickyNav from "@/components/StickyNav";
 import HeroSection from "@/components/HeroSection";
 import BenefitsSection from "@/components/BenefitsSection";
+import ServicesSection from "@/components/ServicesSection";
 
 const HowItWorksSection = lazy(() => import("@/components/HowItWorksSection"));
 const TestimonialsSection = lazy(() => import("@/components/TestimonialsSection"));
@@ -82,6 +83,7 @@ const Index = () => {
       <StickyNav />
       <HeroSection />
       <BenefitsSection />
+      <ServicesSection />
       <Suspense fallback={<HowItWorksSkeleton />}>
         <HowItWorksSection />
       </Suspense>
