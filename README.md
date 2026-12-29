@@ -238,3 +238,11 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+## Publicação em produção
+
+O domínio renovarhigiene.com.br é servido pelo Cloudflare Pages, no projeto renovarhigiene, ligado ao repositório tiprado/renovarhigiene. A ramificação de produção é main.
+
+- Comando de build: npm run build
+- Diretório de saída: dist
+- Após um push para main, confirmar a implantação em Workers e Pages → renovarhigiene → Implantações.
