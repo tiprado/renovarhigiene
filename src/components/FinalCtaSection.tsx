@@ -125,7 +125,7 @@ const FinalCtaSection = () => {
             O seu sofá pode estar limpo ainda esta semana
           </h2>
           <p className="text-sm md:text-base lg:text-lg mt-6 leading-relaxed mx-auto max-w-xs md:max-w-md lg:max-w-xl" style={{ color: "rgba(255,255,255,0.80)" }}>
-            Uma mensagem é tudo o que precisa. Sem formulários, sem visitas desnecessárias, sem stress.
+            Uma mensagem é tudo o que precisa. Sem formulários, sem visitas desnecessárias, sem estresse.
           </p>
         </AnimatedBlock>
 
@@ -171,11 +171,11 @@ const FinalCtaSection = () => {
           <div className="mt-12 lg:mt-14 inline-flex flex-wrap items-center justify-center gap-4 md:gap-6">
             <div className="inline-flex items-center gap-2 rounded-full px-4 py-2" style={{ backgroundColor: "rgba(255,255,255,0.10)" }}>
               <StarSmall />
-              <span className="text-xs font-medium" style={{ color: "rgba(255,255,255,0.85)" }}>4.9 · 47 avaliações</span>
+              <span className="text-xs font-medium" style={{ color: "rgba(255,255,255,0.85)" }}>4,9 · 47 avaliações</span>
             </div>
             <div className="inline-flex items-center gap-2 rounded-full px-4 py-2" style={{ backgroundColor: "rgba(255,255,255,0.10)" }}>
               <ShieldSmall />
-              <span className="text-xs font-medium" style={{ color: "rgba(255,255,255,0.85)" }}>Resultado garantido</span>
+              <span className="text-xs font-medium" style={{ color: "rgba(255,255,255,0.85)" }}>Resultado visível</span>
             </div>
             <div className="inline-flex items-center gap-2 rounded-full px-4 py-2" style={{ backgroundColor: "rgba(255,255,255,0.10)" }}>
               <PinSmall />
