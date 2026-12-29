@@ -197,19 +197,18 @@ const Footer = () => {
         {/* Bottom bar — Mobile */}
         <div className="pt-8 pb-2 flex flex-col items-center text-center md:hidden" style={{ gap: "10px" }}>
           <p className="text-xs" style={{ color: "rgba(255,255,255,0.35)" }}>© 2025 Renovar Higiene · Jaraguá do Sul, SC</p>
-          <p className="text-xs" style={{ color: "rgba(255,255,255,0.25)" }}>CNPJ XX.XXX.XXX/0001-XX</p>
           <p className="text-xs italic" style={{ color: "rgba(255,255,255,0.20)" }}>Desenvolvido com ♥ para lares mais saudáveis</p>
         </div>
 
         {/* Bottom bar — Tablet */}
         <div className="hidden md:flex lg:hidden pt-8 pb-2 flex-row items-center justify-between gap-4">
-          <p className="text-xs flex-shrink-0" style={{ color: "rgba(255,255,255,0.35)" }}>© 2025 Renovar Higiene · CNPJ XX.XXX.XXX/0001-XX · Jaraguá do Sul, SC</p>
+          <p className="text-xs flex-shrink-0" style={{ color: "rgba(255,255,255,0.35)" }}>© 2025 Renovar Higiene · Jaraguá do Sul, SC</p>
           <p className="text-xs italic text-right flex-shrink-0" style={{ color: "rgba(255,255,255,0.25)" }}>Desenvolvido com ♥ para lares mais saudáveis</p>
         </div>
 
         {/* Bottom bar — Desktop */}
         <div className="hidden lg:grid pt-8 pb-2 items-center gap-4" style={{ gridTemplateColumns: "1fr auto 1fr" }}>
-          <p className="text-xs whitespace-nowrap" style={{ color: "rgba(255,255,255,0.35)" }}>© 2025 Renovar Higiene · CNPJ XX.XXX.XXX/0001-XX · Jaraguá do Sul, SC, Brasil</p>
+          <p className="text-xs whitespace-nowrap" style={{ color: "rgba(255,255,255,0.35)" }}>© 2025 Renovar Higiene · Jaraguá do Sul, SC, Brasil</p>
           <div className="flex items-center justify-center gap-6">
             <span className="text-xs whitespace-nowrap" style={{ color: "rgba(255,255,255,0.30)" }}>✓ Profissionais treinados</span>
             <span className="text-xs whitespace-nowrap" style={{ color: "rgba(255,255,255,0.30)" }}>✓ Produtos certificados</span>
