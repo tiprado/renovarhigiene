@@ -74,9 +74,9 @@ const cards = [
   { Icon: SparkleIcon, title: "Sofá como novo", description: "A higienização profissional remove sujeira profunda, manchas e resíduos invisíveis, devolvendo a aparência e a sensação de sofá novo.", sensory: "Como se você tivesse acabado de comprar o sofá." },
   { Icon: LeafIcon, title: "Cheiro de limpeza de verdade", description: "Sem aquele cheiro de pet, criança ou mofo que persiste mesmo depois de limpar. O ambiente fica realmente fresco e agradável.", sensory: "Aquele cheiro que faz a visita perguntar: que produto é esse?" },
   { Icon: ShieldHeartIcon, title: "Mais saúde para a família", description: "A higienização ajuda a reduzir a presença de ácaros, fungos e alérgenos nas fibras do tecido, beneficiando especialmente crianças e pets.", sensory: "Respirar melhor começa no sofá da sala." },
-  { Icon: ClockIcon, title: "Seu tempo de volta", description: "Chega de tentar limpar sofá em casa com produtos que não funcionam. A Renovar Higiene resolve tudo para você, sem trabalho e sem stress.", sensory: "Use esse tempo para o que realmente importa." },
+  { Icon: ClockIcon, title: "Seu tempo de volta", description: "Chega de tentar limpar sofá em casa com produtos que não funcionam. A Renovar Higiene resolve tudo para você, sem trabalho e sem estresse.", sensory: "Use esse tempo para o que realmente importa." },
   { Icon: HouseIcon, title: "Casa que você tem orgulho de mostrar", description: "Sofá limpo, tapete sem manchas. Receba visitas sem aquela preocupação de última hora com o estado dos estofados.", sensory: "Aquela sensação de casa pronta para receber." },
-  { Icon: SofaIcon, title: "Sofá que dura muito mais", description: "A higienização regular e a impermeabilização protegem o tecido contra desgaste, manchas futuras e deterioração, prolongando a vida útil dos seus estofados.", sensory: "Cuidar é mais barato do que repor." },
+  { Icon: SofaIcon, title: "Sofá que dura muito mais", description: "A higienização regular e a impermeabilização protegem o tecido contra desgaste, manchas futuras e deterioração, prolongando a vida útil dos seus estofados.", sensory: "Cuidar ajuda a prolongar a vida útil do sofá." },
 ];
 
 /* ─── Animated wrapper ─── */
